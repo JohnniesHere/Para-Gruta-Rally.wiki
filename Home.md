@@ -1,1 +1,1 @@
-Welcome to the Para-Gruta-Rally wiki!
+Welcome to the wiki page of Gretali Charity Management System! This is a web application designed for the "Gretali" charity organization. Using this system, administrators can manage events, track participants, and coordinate their dream car initiatives more efficiently.
