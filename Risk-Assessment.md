@@ -1,1 +1,1 @@
-![](https://www.figma.com/board/9jv3vx1nEyzihuc8TE9J9K/Para-Gruta_Rally?node-id=167-1507&t=aeUDqWLF31mlUzgj-4)
+![image](https://github.com/user-attachments/assets/120b632e-82b0-49b8-959c-3a4c83702e05)
