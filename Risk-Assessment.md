@@ -1,0 +1,1 @@
+![](https://www.figma.com/board/9jv3vx1nEyzihuc8TE9J9K/Para-Gruta_Rally?node-id=167-1507&t=aeUDqWLF31mlUzgj-4)
