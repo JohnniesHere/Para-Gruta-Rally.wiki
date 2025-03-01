@@ -8,11 +8,11 @@ The core activities of Para-Gruta-Rally focus on unique off-road experiences, wi
 
 # The Project's Target
 A comprehensive management system to improve the organization's programs and event coordination by:
-> Streamlining participant registration processes
-> Enhancing event management and coordination
-> Improving tracking of children's data and preferences
-> Enabling better resource allocation and volunteer management
-> Providing analytics and reporting capabilities
+	* Streamlining participant registration processes
+	* Enhancing event management and coordination
+	* Improving tracking of children's data and preferences
+	* Enabling better resource allocation and volunteer management
+	* Providing analytics and reporting capabilities
 
 ### System Features
 
