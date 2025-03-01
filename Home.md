@@ -14,7 +14,7 @@ A comprehensive management system to improve the organization's programs and eve
 * Enabling better resource allocation and volunteer management
 * Providing analytics and reporting capabilities
 
-### System Features
+## System Features
 
 1.  Participant Management
 	* Registration and profile management
