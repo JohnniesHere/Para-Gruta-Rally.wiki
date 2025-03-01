@@ -1,9 +1,46 @@
-Welcome to the wiki page of Gretali Charity Management System! This is a web application designed for the "Gretali" charity organization. Using this system, administrators can manage events, track participants, and coordinate their dream car initiatives more efficiently.
+Welcome to the wiki page of Para-Gruta-Rally Charity Management System! This is a web application designed for the Gruta-Rally charity organization. Using this system, administrators can manage events, track participants, and coordinate their dream car initiatives more efficiently.
 
 
 # Association Description
-Gretali was founded in 2015 as a result of the founder's friend sustaining a serious injury. Shortly after the friend's recovery process was completed, Gretali began operating as a registered non-profit organization, connecting pharmacies with social and medical projects.
-The organization's central activities focus on "dream" car events, where participants ride in cars that cost around 3,500 NIS. Beyond this, the organization works with social initiatives designed to connect with and bring joy to pediatric communities.
-In 2018, they established the "Parkagreatly" event where 14 vehicles participated, each paired with a child with disabilities. The event focused on creating an authentic driving experience for children, allowing them to fulfill their dreams. The event received extensive media coverage and has since expanded to reach not only through special events but also by working with schools across the country.
-Schools use our educational project to engage students in a unique educational approach to participating in charity. The engagement creates awareness and significant value. The organization continues to hold more and more events each year with improved management and operational procedures. Their great dream is growing.
-The core goal of the organization's activities is to provide a unique experience. In these events, children ride in cars promised to them personally, in a realistic simulation - a one-time experience that fulfills their dreams and gives them a sense of independence and freedom
+Founded in 2015 by a group of passionate friends, Gruta-Rally quickly grew into a recognized non-profit organization. A year after its establishment, the organization transitioned into a registered company, bridging social initiatives with motorsport projects.
+
+The core activities of Para-Gruta-Rally focus on unique off-road experiences, with special vehicles designed to provide unforgettable adventures for children with disabilities. These vehicles offer a safe and thrilling ride, completely free of charge. In addition, the organization is actively involved in social initiatives and community engagement programs.
+
+# The Project's Target
+A comprehensive management system to improve the organization's programs and event coordination by:
+
+* Streamlining participant registration processes
+* Enhancing event management and coordination
+* Improving tracking of children's data and preferences
+* Enabling better resource allocation and volunteer management
+* Providing analytics and reporting capabilities
+
+### System Features
+
+1.  Participant Management
+
+* Registration and profile management
+* Medical and preference information tracking
+* Parent/guardian contact management
+
+
+2. Event Coordination
+
+* Event creation and scheduling
+* Vehicle and driver assignment
+* Location and route planning
+
+
+3. Volunteer (Instructors) Portal
+
+* Volunteer registration and scheduling
+* Training and documentation access
+* Communication tools
+
+
+4. Administrative Dashboard
+
+* Real-time event monitoring
+* Reporting and analytics
+
+
