@@ -214,3 +214,6 @@ This architecture document outlines a comprehensive event management system desi
 - Event Resources (linking events to vehicles, locations, etc.)
 
 ![image](https://github.com/user-attachments/assets/e8c34f8b-61b5-4506-bc8b-9448ddbd5a09)
+
+![image](https://github.com/user-attachments/assets/d18ce9db-ffa8-4f3d-a336-0fb913e12828)
+
