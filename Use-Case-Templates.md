@@ -1,1 +1,9 @@
-![image](https://github.com/user-attachments/assets/7c472e57-fd9e-40c7-be54-5abbdfcf1f89)
+<img width="1136" alt="use case 1" src="https://github.com/user-attachments/assets/cb4122a9-0a64-40ce-9377-e0223c92a6b6" />
+<img width="1136" alt="use case 2" src="https://github.com/user-attachments/assets/7546da52-d871-443f-8045-07cc1550026e" />
+<img width="1136" alt="use case 3" src="https://github.com/user-attachments/assets/9f88d3b0-6b47-4d56-90fd-bf64c3b5b3fa" />
+<img width="1136" alt="use case 4" src="https://github.com/user-attachments/assets/83b821f0-2dca-48d3-a2a6-949b72a40c21" />
+<img width="1136" alt="use case 5" src="https://github.com/user-attachments/assets/06449989-4751-4733-9fc2-e9a38eb0dde6" />
+<img width="1168" alt="use case 6" src="https://github.com/user-attachments/assets/59f3c9de-6aec-4bb9-9b91-7825a1eca51c" />
+<img width="1312" alt="use case 7" src="https://github.com/user-attachments/assets/2f4a4738-aebf-4ced-9fe2-ef842ae5492d" />
+<img width="1008" alt="use case 8" src="https://github.com/user-attachments/assets/8ffe6941-b6ef-44b5-bc14-86500b3eaadf" />
+<img width="1040" alt="use case 9" src="https://github.com/user-attachments/assets/72a88a78-9a07-4315-88be-32d225b5fe4c" />
