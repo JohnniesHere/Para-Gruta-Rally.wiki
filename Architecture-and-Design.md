@@ -213,7 +213,7 @@ This architecture document outlines a comprehensive event management system desi
 - Form Submissions
 - Event Resources (linking events to vehicles, locations, etc.)
 
-![image](https://github.com/user-attachments/assets/e8c34f8b-61b5-4506-bc8b-9448ddbd5a09)
+![image](https://github.com/user-attachments/assets/a5823f19-d3ab-4f05-9bba-4ee1ce34d821)
 
 ![image](https://github.com/user-attachments/assets/d18ce9db-ffa8-4f3d-a336-0fb913e12828)
 
