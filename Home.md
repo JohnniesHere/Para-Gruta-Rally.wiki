@@ -1,4 +1,4 @@
-# Para-Gruta-Rally Charity Management System
+# Para-Gruta-Rally Management System
 
 Welcome to the Para-Gruta-Rally Charity Management System! This is a comprehensive web application designed to help the Gruta-Rally charity organization manage events, track participants, and coordinate their dream car initiatives more efficiently.
 
