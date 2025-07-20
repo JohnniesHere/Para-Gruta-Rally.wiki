@@ -271,7 +271,7 @@ npm run build
 
 ---
 
-*This system represents a comprehensive solution for Para-Gruta-Rally's mission to provide safe, exciting, and memorable experiences for children with disabilities through innovative off-road adventures.*
+
 
 ![image](https://github.com/user-attachments/assets/3448b570-6750-4893-8c01-f0d5212ea18f)
 
