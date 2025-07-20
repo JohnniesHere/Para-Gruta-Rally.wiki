@@ -279,6 +279,6 @@ R010 | Team Knowledge Gaps | Medium | 35 | Medium | Documentation, training, kno
 <li><strong>Security Tools</strong>: Enhanced security scanning and monitoring tools</li>
 </ul>
 <hr>
-<p><em>This risk assessment is reviewed monthly and updated based on system evolution, threat landscape changes, and organizational needs. All team members are responsible for identifying and reporting potential risks.</em></p></body></html><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html>
